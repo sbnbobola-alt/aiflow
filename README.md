@@ -1,26 +1,24 @@
-# AIFlow — strona statyczna
+# ISKRA — starter strony
 
-Minimalistyczna, responsywna strona główna polskiego portalu o AI i IT.
+Lekki, responsywny starter statycznej strony portalu ISKRA (HTML, CSS, JavaScript).
 
-## Pliki
-- `index.html` — treść i struktura strony
-- `styles.css` — wygląd i responsywność
-- `script.js` — menu mobilne i demonstracyjna obsługa formularza
-- `assets/favicon.svg` — ikona strony
+## Uruchomienie w VS Code
+1. Rozpakuj archiwum.
+2. Otwórz folder `iskra-vscode` w Visual Studio Code.
+3. Otwórz `index.html` w przeglądarce albo użyj rozszerzenia **Live Server**.
+4. Zmieniaj treści w `index.html`, wygląd w `styles.css`, a interakcje w `script.js`.
 
-## Podgląd lokalny
-Otwórz `index.html` w przeglądarce.
+## Struktura
+- `index.html` — strona główna.
+- `styles.css` — style i responsywność.
+- `script.js` — menu mobilne i aktualny rok w stopce.
+- `assets/iskra-mark.svg` — prosty znak marki.
+- `ISKRA-kontekst.md` — brief marki i ustalenia projektu.
 
-## Publikacja na GitHub Pages
-1. Zaloguj się do GitHuba.
-2. Utwórz repozytorium o nazwie `TWOJLOGIN.github.io` (dla adresu głównego).
-3. Wgraj wszystkie pliki i folder `assets` do głównego katalogu repozytorium.
-4. Wejdź w **Settings → Pages**.
-5. W sekcji **Build and deployment** wybierz **Deploy from a branch**, gałąź `main` i katalog `/ (root)`, następnie zapisz.
-6. Po chwili strona będzie dostępna pod `https://TWOJLOGIN.github.io`.
+## Przed publikacją
+- Zastąp przykładowe artykuły prawdziwymi materiałami.
+- Dodaj docelowe linki do podstron.
+- Skonfiguruj analitykę, SEO, politykę prywatności i ewentualny newsletter.
+- Zweryfikuj prawa do użytych materiałów graficznych i treści.
 
-## Ważne przed uruchomieniem
-- Karty artykułów są przykładowe — zastąp je własnymi publikacjami.
-- Formularz newslettera jest demonstracyjny i nie zbiera adresów. Aby go uruchomić, podłącz zewnętrzną usługę mailingową.
-- Linki do narzędzi AI prowadzą do ich oficjalnych stron.
-- Google Fonts wymaga połączenia z internetem; przy braku połączenia użyta zostanie czcionka systemowa.
+Projekt nie wymaga instalowania zależności ani procesu budowania.

@@ -3,70 +3,96 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="AIFlow – aktualności, narzędzia i praktyczne poradniki ze świata sztucznej inteligencji i IT.">
-  <title>AIFlow — Odkrywaj możliwości AI</title>
-  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <meta name="description" content="ISKRA — wiedza o Google Cloud, Big Data, MCP i sztucznej inteligencji, która inspiruje.">
+  <meta name="theme-color" content="#ffffff">
+  <title>ISKRA — wiedza o technologii, która inspiruje</title>
+  <link rel="icon" href="assets/iskra-mark.svg" type="image/svg+xml">
   <link rel="stylesheet" href="styles.css">
 </head>
 <body>
-<header class="site-header">
-  <div class="container nav-wrap">
-    <a class="brand" href="#" aria-label="AIFlow — strona główna"><span class="brand-mark">✳</span>AI<span>Flow</span></a>
+  <header class="site-header">
+    <a class="brand" href="#" aria-label="ISKRA — strona główna">
+      <img src="assets/iskra-mark.svg" alt="" width="38" height="38">
+      <span>ISKRA</span>
+    </a>
     <button class="menu-toggle" aria-label="Otwórz menu" aria-expanded="false">☰</button>
-    <nav class="nav" aria-label="Główna nawigacja">
-      <a href="#aktualnosci">Aktualności</a><a href="#narzedzia">Narzędzia AI</a><a href="#poradniki">Poradniki</a><a href="#o-nas">O AIFlow</a>
+    <nav class="nav" aria-label="Nawigacja główna">
+      <a href="#obszary">Obszary</a><a href="#artykuly">Artykuły</a>
+      <a href="#misja">O ISKRZE</a><a class="nav-cta" href="mailto:kontakt@twojadomena.pl">Kontakt <span>↗</span></a>
     </nav>
-    <a class="nav-cta" href="#aktualnosci">Odkrywaj AI <span>↗</span></a>
-  </div>
-</header>
+    <div class="header-controls">
+      <label class="language-picker">
+        <span class="sr-only">Wybierz język</span>
+        <select class="language-select" aria-label="Wybierz język">
+          <option value="pl">Polski</option>
+          <option value="en">English</option>
+        </select>
+      </label>
+      <button class="theme-toggle" type="button" aria-label="Włącz tryb ciemny" aria-pressed="false">
+        <span class="theme-icon" aria-hidden="true">☾</span><span class="theme-label">Ciemny</span>
+      </button>
+    </div>
+  </header>
 
-<main>
-<section class="hero container">
-  <div class="hero-copy">
-    <div class="eyebrow"><span class="pulse"></span> ŚWIAT SZTUCZNEJ INTELIGENCJI</div>
-    <h1>Technologia, która<br><span>otwiera możliwości.</span></h1>
-    <p class="hero-lead">Odkrywaj najnowsze rozwiązania AI, poznawaj przydatne narzędzia i wykorzystuj sztuczną inteligencję w pracy oraz codziennym życiu.</p>
-    <div class="hero-actions"><a class="button button-primary" href="#aktualnosci">Poznaj świat AI <span>→</span></a><a class="text-link" href="#narzedzia">Przeglądaj narzędzia <span>↗</span></a></div>
-    <div class="hero-note"><span class="note-icon">✦</span> Wiedza o AI. Bez zbędnego szumu.</div>
-  </div>
-  <div class="hero-art" aria-label="Abstrakcyjna ilustracja połączeń sztucznej inteligencji">
-    <div class="orb orb-one"></div><div class="orb orb-two"></div><div class="orb-core"><span>AI</span></div>
-    <div class="orbit orbit-a"></div><div class="orbit orbit-b"></div>
-    <span class="float-tag tag-one">Generative AI</span><span class="float-tag tag-two">Automation</span><span class="float-tag tag-three">Machine learning</span>
-    <div class="art-caption"><span class="caption-dot"></span> NOWA ERA TECHNOLOGII</div>
-  </div>
-</section>
+  <main>
+    <section class="hero">
+      <div class="hero-copy">
+        <div class="eyebrow"><span class="pulse"></span> TECHNOLOGIA • DANE • INTELIGENCJA</div>
+        <h1>Rozpal ciekawość.<br><span>Odkrywaj możliwości.</span></h1>
+        <p class="hero-lead">Praktyczna wiedza o Google Cloud, Big Data, MCP i AI. Bez zbędnego szumu — z przykładami, które pomagają rozumieć i tworzyć.</p>
+        <div class="hero-actions">
+          <a class="button button-primary" href="#obszary">Odkrywaj tematy <span>→</span></a>
+          <a class="button button-quiet" href="#artykuly">Czytaj artykuły</a>
+        </div>
+        <div class="hero-note"><span class="spark-mini">✦</span> Wiedza o AI, która inspiruje.</div>
+      </div>
+      <div class="visual">
+        <img class="network-image network-image-light" src="assets/iskra-neural-network-blended.png" alt="Neural network with blue violet light and a bright central spark">
+        <img class="network-image network-image-dark" src="assets/neural-brain-continuous.svg" alt="" aria-hidden="true">
+      </div>
+    </section>
 
-<section class="ticker"><div class="container ticker-inner"><span>AI NEWS</span><i></i><span>TECHNOLOGIA</span><i></i><span>INSPIRACJE</span><i></i><span>PORADNIKI</span><i></i><span>PRZYSZŁOŚĆ JEST TERAZ</span></div></section>
+    <section class="topic-strip" id="obszary" aria-label="Obszary tematyczne">
+      <a class="topic" href="#artykuly"><span class="topic-icon">☁</span><span><b>Google Cloud</b><small>Architektura i usługi</small></span><span class="arrow">↗</span></a>
+      <a class="topic" href="#artykuly"><span class="topic-icon">▦</span><span><b>Big Data</b><small>Dane i analityka</small></span><span class="arrow">↗</span></a>
+      <a class="topic" href="#artykuly"><span class="topic-icon">⌘</span><span><b>MCP</b><small>Integracje i agenci</small></span><span class="arrow">↗</span></a>
+      <a class="topic" href="#artykuly"><span class="topic-icon">✧</span><span><b>AI</b><small>Modele i automatyzacje</small></span><span class="arrow">↗</span></a>
+    </section>
 
-<section class="section container" id="aktualnosci">
-  <div class="section-heading"><div><div class="eyebrow">BĄDŹ NA BIEŻĄCO</div><h2>Odkryj, co nowego.</h2><p>Wybrane tematy ze świata AI i nowoczesnych technologii.</p></div><a class="text-link" href="#poradniki">Wszystkie artykuły <span>→</span></a></div>
-  <div class="article-grid">
-    <article class="article-card featured"><div class="article-visual visual-blue"><span class="visual-label">TRENDY AI</span><div class="visual-shape shape-brain">✳</div><span class="visual-number">01</span></div><div class="article-meta">AI W PRAKTYCE <span>•</span> 6 MIN CZYTANIA</div><h3>Agenci AI — od asystenta do samodzielnego działania</h3><p>Jak inteligentne systemy mogą wspierać codzienne zadania i automatyzować procesy.</p><a href="#poradniki" class="card-link">Czytaj artykuł <span>→</span></a></article>
-    <article class="article-card"><div class="article-visual visual-lilac"><span class="visual-label">NARZĘDZIA</span><div class="visual-window"><b>✦</b><span>Prompt studio</span><div class="window-line"></div><div class="window-line short"></div></div><span class="visual-number">02</span></div><div class="article-meta">NARZĘDZIA AI <span>•</span> 4 MIN CZYTANIA</div><h3>Jak wybrać narzędzie AI do swoich potrzeb?</h3><p>Na co zwrócić uwagę, zanim dodasz kolejną aplikację do swojego zestawu.</p><a href="#narzedzia" class="card-link">Czytaj artykuł <span>→</span></a></article>
-    <article class="article-card"><div class="article-visual visual-mint"><span class="visual-label">IT &amp; DEV</span><div class="code-window"><span>01</span> const future = <b>AI</b>;</div><span class="visual-number">03</span></div><div class="article-meta">IT &amp; PROGRAMOWANIE <span>•</span> 8 MIN CZYTANIA</div><h3>AI w pracy programisty: praktyczne zastosowania</h3><p>Od wyjaśniania kodu po testy i dokumentację — gdzie AI naprawdę pomaga?</p><a href="#poradniki" class="card-link">Czytaj artykuł <span>→</span></a></article>
-  </div>
-  <p class="demo-note">Przykładowe karty redakcyjne — możesz podmienić je na własne publikacje.</p>
-</section>
+    <section class="section articles" id="artykuly">
+      <div class="section-heading">
+        <div><div class="eyebrow">WIEDZA, KTÓRA PROWADZI DALEJ</div><h2>Odkrywaj. Ucz się. <span>Twórz.</span></h2></div>
+        <a class="text-link" href="mailto:kontakt@twojadomena.pl">Zaproponuj temat <span>↗</span></a>
+      </div>
+      <div class="cards">
+        <article class="article-card">
+          <div class="card-art art-cloud"><span>GCP</span><div class="cloud-shape">☁</div></div>
+          <div class="card-body"><div class="meta">GOOGLE CLOUD · WPROWADZENIE</div><h3>Od czego zacząć przygodę z Google Cloud?</h3><p>Przegląd podstawowych pojęć i usług, które warto poznać na początku.</p><a href="mailto:kontakt@twojadomena.pl">Czytaj więcej <span>→</span></a></div>
+        </article>
+        <article class="article-card">
+          <div class="card-art art-data"><span>BIG DATA</span><div class="data-bars"><i></i><i></i><i></i><i></i><i></i></div></div>
+          <div class="card-body"><div class="meta">INŻYNIERIA DANYCH · PODSTAWY</div><h3>Jak myśleć o nowoczesnym pipeline danych?</h3><p>Od źródła danych do analityki — poznaj najważniejsze elementy przepływu.</p><a href="mailto:kontakt@twojadomena.pl">Czytaj więcej <span>→</span></a></div>
+        </article>
+        <article class="article-card">
+          <div class="card-art art-mcp"><span>MCP + AI</span><div class="mcp-nodes"><i></i><i></i><i></i><i></i><b>✦</b></div></div>
+          <div class="card-body"><div class="meta">MCP · PRAKTYCZNE ZASTOSOWANIA</div><h3>MCP — jak połączyć modele AI z narzędziami?</h3><p>Wprowadzenie do protokołu, który otwiera nowe możliwości integracji.</p><a href="mailto:kontakt@twojadomena.pl">Czytaj więcej <span>→</span></a></div>
+        </article>
+      </div>
+      <p class="demo-note">Przykładowe karty — zastąp je własnymi artykułami przed publikacją.</p>
+    </section>
 
-<section class="tools-section" id="narzedzia"><div class="container">
-  <div class="section-heading"><div><div class="eyebrow">POZNAJ MOŻLIWOŚCI</div><h2>Narzędzia, które warto znać.</h2><p>Dobry punkt startowy do odkrywania świata AI.</p></div><span class="pill">WYBÓR AIFLOW</span></div>
-  <div class="tools-grid">
-    <a class="tool-card" href="https://chatgpt.com/" target="_blank" rel="noopener"><span class="tool-icon icon-chat">✳</span><span><b>ChatGPT</b><small>Asystent AI do pracy, nauki i kreatywności.</small></span><span class="tool-arrow">↗</span></a>
-    <a class="tool-card" href="https://claude.ai/" target="_blank" rel="noopener"><span class="tool-icon icon-claude">✳</span><span><b>Claude</b><small>Pomoc w analizie, pisaniu i pracy z tekstem.</small></span><span class="tool-arrow">↗</span></a>
-    <a class="tool-card" href="https://gemini.google.com/" target="_blank" rel="noopener"><span class="tool-icon icon-gemini">✧</span><span><b>Gemini</b><small>Rodzina modeli AI od Google.</small></span><span class="tool-arrow">↗</span></a>
-  </div>
-</div></section>
+    <section class="mission" id="misja">
+      <div class="mission-mark"><img src="assets/iskra-mark.svg" alt="" width="54" height="54"></div>
+      <div><div class="eyebrow">PO CO JEST ISKRA?</div><h2>Technologia ma sens,<br>kiedy <span>wiemy, jak ją wykorzystać.</span></h2></div>
+      <p>ISKRA łączy wiedzę, praktykę i inspirację. Chcemy pomagać odkrywać technologie, rozumieć ich działanie i przekuwać pomysły w realne rozwiązania.</p>
+    </section>
+  </main>
 
-<section class="section container guides" id="poradniki"><div class="section-heading"><div><div class="eyebrow">WIEDZA W PRAKTYCE</div><h2>Zacznij od podstaw.</h2><p>Przystępne przewodniki, które pomogą Ci zrobić kolejny krok.</p></div></div>
-  <div class="guide-grid"><a class="guide-card" href="mailto:kontakt@aiflow.pl?subject=Propozycja%20poradnika"><span class="guide-icon">⌘</span><div><b>AI dla początkujących</b><p>Poznaj podstawowe pojęcia i zacznij korzystać z AI.</p></div><span>↗</span></a><a class="guide-card" href="mailto:kontakt@aiflow.pl?subject=Propozycja%20poradnika"><span class="guide-icon">⟡</span><div><b>Prompty, które działają</b><p>Dowiedz się, jak precyzyjnie rozmawiać z modelami.</p></div><span>↗</span></a><a class="guide-card" href="mailto:kontakt@aiflow.pl?subject=Propozycja%20poradnika"><span class="guide-icon">⌘</span><div><b>AI w IT</b><p>Odkryj zastosowania w programowaniu i automatyzacji.</p></div><span>↗</span></a></div>
-</section>
-
-<section class="newsletter"><div class="container newsletter-inner"><div><div class="eyebrow">DOBRY KIERUNEK. RAZ W TYGODNIU.</div><h2>Śledź rozwój AI<br>razem z nami.</h2><p>Ważne nowości, ciekawe narzędzia i inspiracje — bez przeładowanej skrzynki.</p></div><form class="newsletter-form"><label for="email">Twój adres e-mail</label><div class="input-row"><input id="email" type="email" placeholder="np. imie@email.com" required><button type="submit">Zapisz się <span>→</span></button></div><small class="form-message">To demonstracyjny formularz. Przed uruchomieniem newslettera podłącz usługę mailingową.</small></form></div></section>
-</main>
-<footer id="o-nas"><div class="container footer-inner"><a class="brand" href="#"><span class="brand-mark">✳</span>AI<span>Flow</span></a><p>Odkrywaj możliwości sztucznej inteligencji.</p><div class="footer-bottom"><span>© 2026 AIFlow. Wszystkie prawa zastrzeżone.</span><span>Tworzymy przyszłość świadomie.</span></div></div></footer>
-<script src="script.js"></script>
-</body></html>
+  <footer class="footer">
+    <a class="brand footer-brand" href="#"><img src="assets/iskra-mark.svg" alt="" width="32" height="32"><span>ISKRA</span></a>
+    <p>Wiedza o AI, która inspiruje.</p>
+    <span class="copyright">© <span id="year"></span> ISKRA. Wszystkie prawa zastrzeżone.</span>
+  </footer>
+  <script src="script.js"></script>
+</body>
+</html>
